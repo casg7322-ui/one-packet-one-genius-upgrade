@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const sentence =
-  "Toss drained noodles in a hot pan with seasoning and starchy cooking water until it hisses into a glossy amber emulsion clinging to each springy strand, steaming and savory.";
+  "Sizzle seasoning in hot oil until mahogany-dark, nutty with toasted shallot, then toss drained noodles with starchy water into a glossy emulsion clinging to each springy strand.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
